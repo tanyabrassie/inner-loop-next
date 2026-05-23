@@ -24,6 +24,9 @@ import leisurePoster from '../images/leisure.webp';
 import materialsSpread from '../images/materials-spread.webp';
 import cooperationPoster from '../images/Cooperation-blue.jpg';
 import bloomers2025 from '../images/bloomers-poster-2025.webp';
+import itakeBus from '../images/itakebus.jpg';
+import datacenterspread from '../images/data-center-spread.jpg';
+import photosynthesis from '../images/photosynthesis.jpg';
 
 import NextImage from 'next/image';
 
@@ -53,22 +56,34 @@ export const RecentPrintContent = () => {
       <Image
         loading={'eager'}
         priority={true}
+        src={photosynthesis}
+        alt='Photosynthesis poster'
+      />
+      <Image
+        loading={'eager'}
+        priority={true}
         src={bloomers2025}
         alt='Bloomers, flowers in a vase'
       />
-
+      <Image
+        loading={'eager'}
+        priority={true}
+        src={walkableCity}
+        alt='Philly, a walkable city! poster'
+      />
+      <Image
+        loading={'eager'}
+        priority={true}
+        src={itakeBus}
+        alt='Cooperation poster'
+      />
       <Image
         loading={'eager'}
         priority={true}
         src={bloomersTwo}
         alt='Blooming Flowers'
       />
-      <Image
-        loading={'eager'}
-        priority={true}
-        src={cooperationPoster}
-        alt='Cooperation poster'
-      />
+
       <Image
         loading={'eager'}
         sizes='(max-width: 768px) 100vw, (max-width: 1000px) 25vw'
@@ -118,24 +133,25 @@ export const RecentPrintContent = () => {
         priority={true}
         alt='triangle pile poster image'
       />
-      <Image
+      {/* <Image
         loading={'eager'}
         sizes='(max-width: 768px) 100vw, (max-width: 1000px) 25vw'
         src={learningPoster}
         priority={true}
         alt='image of Learning Poster'
-      />
-      <Image
-        loading={'eager'}
-        priority={true}
-        src={walkableCity}
-        alt='Philly, a walkable city! poster'
-      />
+      /> */}
+
       <Image
         loading={'eager'}
         priority={true}
         src={bikePoster}
         alt='Support Protected Bike Lanes Poster'
+      />
+      <Image
+        loading={'eager'}
+        priority={true}
+        src={datacenterspread}
+        alt='data centers zine, inside spread'
       />
       <Image
         loading={'eager'}

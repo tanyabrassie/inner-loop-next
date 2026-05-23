@@ -27,7 +27,7 @@ export const Content = () => {
           </SectionBox>
 
           {/* FAIRS */}
-          <SectionBox sectionNuggetTitle='fairs & things'>
+          <SectionBox sectionNuggetTitle='fairs & events'>
             <FairContent />
           </SectionBox>
 

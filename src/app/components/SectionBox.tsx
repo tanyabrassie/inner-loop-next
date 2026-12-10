@@ -1,3 +1,4 @@
+import type { JSX } from 'react';
 import sectionStyles from './sectionBox.module.css';
 
 interface Props {

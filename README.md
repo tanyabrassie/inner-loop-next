@@ -2,17 +2,17 @@ This is a [Next.js](https://nextjs.org/) project bootstrapped with [`create-next
 
 ## Getting Started
 
-First, run the development server:
+Use Node.js 24 (`nvm use`) and npm 11.19.1 or newer. Install the
+locked dependencies and start the development server.
 
 ```bash
+npm ci
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
+
+When resolving direct and transitive dependencies from the npm registry, npm
+only selects releases at least seven days old. This project sets the cooldown
+in `.npmrc`.
 
 Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
 

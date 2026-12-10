@@ -1,5 +1,5 @@
 'use client';
-import { useState } from 'react';
+import { useState, type JSX } from 'react';
 import { JazzyText } from './Typography';
 import emailLinkStyles from './emailLink.module.css';
 

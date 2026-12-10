@@ -1,3 +1,4 @@
+import Link from 'next/link';
 import { Logo } from './Logo/Logo';
 import { JazzyText } from './Typography';
 import { EmailLink } from './EmailLink';
@@ -8,12 +9,12 @@ const Header = () => {
   return (
     <nav className={headerStyles.headerContainer}>
       <div className={headerStyles.links}>
-        <a className={typographyStyles.link} href='/'>
+        <Link className={typographyStyles.link} href='/'>
           <JazzyText text='Home' />
-        </a>
-        <a className={typographyStyles.link} href='/about'>
+        </Link>
+        <Link className={typographyStyles.link} href='/about'>
           <JazzyText text='About' />
-        </a>
+        </Link>
         <a
           className={typographyStyles.link}
           href='https://store.innerloop.press/'
@@ -21,9 +22,9 @@ const Header = () => {
           <JazzyText text='Store' />
         </a>
 
-        <a className={typographyStyles.link} href='/printing'>
+        <Link className={typographyStyles.link} href='/printing'>
           <JazzyText text='Printing' />
-        </a>
+        </Link>
         <a
           className={typographyStyles.link}
           href='https://instagram.com/innerloop.press'

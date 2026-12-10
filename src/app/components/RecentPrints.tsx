@@ -55,31 +55,31 @@ export const RecentPrintContent = () => {
     <ContentContainer>
       <Image
         loading={'eager'}
-        priority={true}
+        preload
         src={photosynthesis}
         alt='Photosynthesis poster'
       />
       <Image
         loading={'eager'}
-        priority={true}
+        preload
         src={bloomers2025}
         alt='Bloomers, flowers in a vase'
       />
       <Image
         loading={'eager'}
-        priority={true}
+        preload
         src={walkableCity}
         alt='Philly, a walkable city! poster'
       />
       <Image
         loading={'eager'}
-        priority={true}
+        preload
         src={itakeBus}
         alt='Cooperation poster'
       />
       <Image
         loading={'eager'}
-        priority={true}
+        preload
         src={bloomersTwo}
         alt='Blooming Flowers'
       />
@@ -88,12 +88,12 @@ export const RecentPrintContent = () => {
         loading={'eager'}
         sizes='(max-width: 768px) 100vw, (max-width: 1000px) 25vw'
         src={spaceTrashSpread}
-        priority={true}
+        preload
         alt='image of Space Trash zine.'
       />
       <Image
         loading={'eager'}
-        priority={true}
+        preload
         src={toxicEarth}
         alt='Radioactive Land Poster'
       />
@@ -101,28 +101,28 @@ export const RecentPrintContent = () => {
         loading={'eager'}
         sizes='(max-width: 768px) 100vw, (max-width: 1000px) 25vw'
         src={eyePoster}
-        priority={true}
+        preload
         alt='image of poster with an eye inspired imagery.'
       />
       <Image
         loading={'eager'}
         sizes='(max-width: 768px) 100vw, (max-width: 1000px) 25vw'
         src={posturePoster}
-        priority={true}
+        preload
         alt='image of Poster poster'
       />
       <Image
         loading={'eager'}
         sizes='(max-width: 768px) 100vw, (max-width: 1000px) 25vw'
         src={spaceTrashSpread}
-        priority={true}
+        preload
         alt='image of Space Trash zine.'
       />
       <Image
         loading={'eager'}
         sizes='(max-width: 768px) 100vw, (max-width: 1000px) 25vw'
         src={toxicLagoonsSpread}
-        priority={true}
+        preload
         alt='Image of inside spread of Toxic Lagoons zine'
       />
 
@@ -130,26 +130,26 @@ export const RecentPrintContent = () => {
         loading={'eager'}
         sizes='(max-width: 768px) 100vw, (max-width: 1000px) 25vw'
         src={trianglePile}
-        priority={true}
+        preload
         alt='triangle pile poster image'
       />
       {/* <Image
         loading={'eager'}
         sizes='(max-width: 768px) 100vw, (max-width: 1000px) 25vw'
         src={learningPoster}
-        priority={true}
+        preload
         alt='image of Learning Poster'
       /> */}
 
       <Image
         loading={'eager'}
-        priority={true}
+        preload
         src={bikePoster}
         alt='Support Protected Bike Lanes Poster'
       />
       <Image
         loading={'eager'}
-        priority={true}
+        preload
         src={datacenterspread}
         alt='data centers zine, inside spread'
       />
@@ -157,12 +157,12 @@ export const RecentPrintContent = () => {
         loading={'eager'}
         sizes='(max-width: 768px) 100vw, (max-width: 1000px) 25vw'
         src={natureBlur}
-        priority={true}
+        preload
         alt='image of Nature Blur Poster'
       />
       <Image
         loading={'eager'}
-        priority={true}
+        preload
         src={materialsSpread}
         alt='Materials zine inside spread.'
       />
@@ -170,56 +170,56 @@ export const RecentPrintContent = () => {
         loading={'eager'}
         sizes='(max-width: 768px) 100vw, (max-width: 0200px) 50vw'
         src={leisurePoster}
-        priority={true}
+        preload
         alt='scan of an inside spread of e-waste zine.'
       />
       <Image
         loading={'eager'}
         sizes='(max-width: 768px) 100vw, (max-width: 0200px) 50vw'
         src={spaceTrashCover}
-        priority={true}
+        preload
         alt='Space Trash Zine cover'
       />
       <Image
         loading={'eager'}
         sizes='(max-width: 768px) 100vw, (max-width: 1000px) 50vw'
         src={sexyBook}
-        priority={true}
+        preload
         alt='image of poster with an illustration of a sexy book on it.'
       />
       <Image
         loading={'eager'}
         sizes='(max-width: 768px) 100vw, (max-width: 1000px) 50vw'
         src={eWasteSpread}
-        priority={true}
+        preload
         alt='scan of an inside spread of e-waste zine.'
       />
       <Image
         loading={'eager'}
         sizes='(max-width: 768px) 100vw, (max-width: 1000px) 50vw'
         src={dataZooms}
-        priority={true}
+        preload
         alt='image of Data Zooms poster'
       />
       <Image
         loading={'eager'}
         sizes='(max-width: 768px) 100vw, (max-width: 0200px) 50vw'
         src={spacehouse}
-        priority={true}
+        preload
         alt='image of Space House poster'
       />
       <Image
         loading={'eager'}
         sizes='(max-width: 768px) 100vw, (max-width: 1000px) 50vw'
         src={userFriendly}
-        priority={true}
+        preload
         alt='scan of an user friendly zine cover.'
       />
       <Image
         loading={'eager'}
         sizes='(max-width: 768px) 100vw, (max-width: 1200px0 50vw'
         src={society}
-        priority={true}
+        preload
         alt='image of Society poster'
       />
       <Text>...more coming soon!</Text>

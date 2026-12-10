@@ -81,19 +81,19 @@ export const FairContent = ({ test }: any) => {
           </a>
         </ListItem> */}
         <ListItem time={``}>
-          <a href='https://www.eventeny.com/events/jersey-art-book-fair-2026-23583/'>
-            Jersey Art Book Fair
+          <a href='https://www.phillyzinefest.org/'>
+            Philly Zine Fest
             <br />
-            May 2, 2026
+            Dec 12, 2026
           </a>
         </ListItem>
-        <ListItem time={``}>
+        {/* <ListItem time={``}>
           <a href='https://www.seattleartbookfair.org/'>
             Seattle Art Book Fair
             <br />
             May 9-10, 2026
           </a>
-        </ListItem>
+        </ListItem> */}
       </List>
     </ContentContainer>
   );

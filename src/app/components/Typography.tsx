@@ -1,3 +1,4 @@
+import type { JSX } from 'react';
 import typographyStyles from './typography.module.css';
 
 export const JazzyText = ({

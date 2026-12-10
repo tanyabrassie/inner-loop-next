@@ -3,29 +3,36 @@
   "version": "0.1.0",
   "private": true,
   "engines": {
-    "npm": ">=8.0.0 <9.0.0",
-    "node": ">=18.0.0"
+    "npm": ">=11.19.1",
+    "node": ">=22.9.0"
+  },
+  "devEngines": {
+    "packageManager": {
+      "name": "npm",
+      "version": ">=11.19.1",
+      "onFail": "error"
+    }
   },
   "scripts": {
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
-    "lint": "next lint"
+    "lint": "eslint ."
   },
   "dependencies": {
-    "@next/third-parties": "^15.0.3",
-    "next": "14.2.6",
-    "react": "^18",
-    "react-dom": "^18",
-    "sharp": "^0.33.5",
+    "@next/third-parties": "16.5.0",
+    "next": "16.5.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "sharp": "^0.35.6",
     "styled-components": "^6.1.12"
   },
   "devDependencies": {
     "@types/node": "^20",
-    "@types/react": "^18",
-    "@types/react-dom": "^18",
-    "eslint": "^8",
-    "eslint-config-next": "14.2.6",
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.3.0",
+    "eslint": "^9.39.0",
+    "eslint-config-next": "16.5.0",
     "sass": "^1.97.2",
     "typescript": "^5"
   }

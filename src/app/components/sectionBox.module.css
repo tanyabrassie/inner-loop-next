@@ -23,10 +23,6 @@
   font-size: 11px;
   right: 20px;
   top: -12px;
-
-  &::nth-letter(odd) {
-    transform: rotate(20deg);
-  }
 }
 
 .title {

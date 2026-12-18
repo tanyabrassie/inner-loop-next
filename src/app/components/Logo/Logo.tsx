@@ -196,7 +196,12 @@ export const Logo = () => {
       <div
         ref={rightOutlineRef}
         className='right-outline eye-left draggable'
-      ></div>
+      >
+        <span className='logoSantaHat' aria-hidden='true'>
+          <span className='logoSantaHatTail' />
+          <span className='logoSantaHatCrown' />
+        </span>
+      </div>
       <div
         ref={rightCircleRef}
         onMouseEnter={onRightCircleClick}

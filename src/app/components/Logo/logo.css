@@ -112,6 +112,57 @@
   z-index: 100;
 }
 
+.logoSantaHat {
+  --hat-outline-color: #464545;
+
+  position: absolute;
+  top: -39px;
+  left: 17px;
+  width: 78px;
+  height: 51px;
+  transform: rotate(7deg);
+  pointer-events: none;
+}
+
+.logoSantaHatCrown,
+.logoSantaHatTail {
+  position: absolute;
+  inset: 0;
+  background: #ff0016;
+}
+
+.logoSantaHatCrown {
+  clip-path: polygon(1px 45px, 20px 0, 64px 45px);
+}
+
+.logoSantaHatTail {
+  clip-path: polygon(20px 0, 76px 34px, 39px 31px);
+}
+
+.logoSantaHat::before,
+.logoSantaHat::after {
+  position: absolute;
+  z-index: 1;
+  box-sizing: border-box;
+  background: #fffaf5;
+  border: 3px solid var(--hat-outline-color);
+  content: '';
+}
+
+.logoSantaHat::before {
+  inset: auto 13px 0 0;
+  height: 13px;
+  border-radius: 8px;
+}
+
+.logoSantaHat::after {
+  top: 30px;
+  left: 73px;
+  width: 15px;
+  height: 15px;
+  border-radius: 50%;
+}
+
 .left-fill {
   width: 78px;
   height: 78px;
@@ -151,6 +202,7 @@
 
 .logoText {
   position: absolute;
+  z-index: 101;
   pointer-events: none;
   user-select: none;
   top: -29px;

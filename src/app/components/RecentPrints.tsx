@@ -27,6 +27,9 @@ import bloomers2025 from '../images/bloomers-poster-2025.webp';
 import itakeBus from '../images/itakebus.jpg';
 import datacenterspread from '../images/data-center-spread.jpg';
 import photosynthesis from '../images/photosynthesis.jpg';
+import streetTree from '../images/water-street-tree.jpg';
+import benFranklin from '../images/ben-franklin-poster.jpg';
+import srt from '../images/srt-poster.jpg';
 
 import NextImage from 'next/image';
 
@@ -53,6 +56,19 @@ const Text = styled.strong`
 export const RecentPrintContent = () => {
   return (
     <ContentContainer>
+       <Image
+        loading={'eager'}
+        preload
+        src={srt}
+        alt='Schuylkill River Trail poster'
+      />
+       <Image
+        loading={'eager'}
+        preload
+        src={benFranklin}
+        alt='Ben Franklin Bridge poster'
+      />
+    
       <Image
         loading={'eager'}
         preload
@@ -65,6 +81,7 @@ export const RecentPrintContent = () => {
         src={bloomers2025}
         alt='Bloomers, flowers in a vase'
       />
+      
       <Image
         loading={'eager'}
         preload
@@ -91,6 +108,7 @@ export const RecentPrintContent = () => {
         preload
         alt='image of Space Trash zine.'
       />
+       
       <Image
         loading={'eager'}
         preload
@@ -125,7 +143,14 @@ export const RecentPrintContent = () => {
         preload
         alt='Image of inside spread of Toxic Lagoons zine'
       />
+      
 
+<Image
+        loading={'eager'}
+        preload
+        src={streetTree}
+        alt='Water your Street Tree PSA Poster'
+      />
       <Image
         loading={'eager'}
         sizes='(max-width: 768px) 100vw, (max-width: 1000px) 25vw'

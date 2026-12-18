@@ -56,19 +56,19 @@ const Text = styled.strong`
 export const RecentPrintContent = () => {
   return (
     <ContentContainer>
-       <Image
+      <Image
         loading={'eager'}
         preload
         src={srt}
         alt='Schuylkill River Trail poster'
       />
-       <Image
+      <Image
         loading={'eager'}
         preload
         src={benFranklin}
         alt='Ben Franklin Bridge poster'
       />
-    
+
       <Image
         loading={'eager'}
         preload
@@ -81,7 +81,7 @@ export const RecentPrintContent = () => {
         src={bloomers2025}
         alt='Bloomers, flowers in a vase'
       />
-      
+
       <Image
         loading={'eager'}
         preload
@@ -108,7 +108,7 @@ export const RecentPrintContent = () => {
         preload
         alt='image of Space Trash zine.'
       />
-       
+
       <Image
         loading={'eager'}
         preload
@@ -143,9 +143,8 @@ export const RecentPrintContent = () => {
         preload
         alt='Image of inside spread of Toxic Lagoons zine'
       />
-      
 
-<Image
+      <Image
         loading={'eager'}
         preload
         src={streetTree}

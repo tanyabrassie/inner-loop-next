@@ -80,11 +80,19 @@ export const FairContent = ({ test }: any) => {
             April 25-26, 2026
           </a>
         </ListItem> */}
+
         <ListItem time={``}>
-          <a href='https://www.phillyzinefest.org/'>
-            Philly Zine Fest
+          <a href='https://www.instagram.com/tomorrowtoday.us/'>
+            Small Press Mini Market <br />@ TomorrowToday, Manayunk
             <br />
-            Dec 12, 2026
+            Dec 19, 2026
+          </a>
+        </ListItem>
+        <ListItem time={``}>
+          <a href='https://luma.com/r6x1srrz'>
+            Last Minute Market <br />@ Star|bolt, Fishtown
+            <br />
+            Dec 20, 2026
           </a>
         </ListItem>
         {/* <ListItem time={``}>

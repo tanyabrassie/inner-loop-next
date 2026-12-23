@@ -1,5 +1,6 @@
 import styled, { keyframes } from 'styled-components';
 import snowman from '../images/animated-snowman.gif';
+import Image from 'next/image';
 
 const ContentContainer = styled.div`
   padding: 30px 20px 20px;
@@ -58,16 +59,21 @@ const SectionHeader = styled.h2`
   font-size: 12px;
 `;
 
+const WinterMessage = styled.div`
+  display: flex;
+  flex-direction: column;
+  align-content: center;
+`;
+
 export const FairContent = ({ test }: any) => {
   return (
     <ContentContainer>
       <SectionHeader>Upcoming Events</SectionHeader>
       <List>
-        {/* <ListItem time={`.4s`}>
-          <a href='https://artbookfair.eastcityart.com/'>
-            Capital Art Book Fair - Apr 5-6, 2025
-          </a>
-        </ListItem> */}
+        <WinterMessage>
+          <Image src={snowman} alt='a wiggling snowman gif' />
+          Hunkered down for winter!
+        </WinterMessage>
         {/* <ListItem time={``}>
           <a href='https://printphilly.org/printphilly-2025/'>
             printPhilly! - Apr 12, 2025
@@ -81,20 +87,7 @@ export const FairContent = ({ test }: any) => {
           </a>
         </ListItem> */}
 
-        <ListItem time={``}>
-          <a href='https://www.instagram.com/tomorrowtoday.us/'>
-            Small Press Mini Market <br />@ TomorrowToday, Manayunk
-            <br />
-            Dec 19, 2026
-          </a>
-        </ListItem>
-        <ListItem time={``}>
-          <a href='https://luma.com/r6x1srrz'>
-            Last Minute Market <br />@ Star|bolt, Fishtown
-            <br />
-            Dec 20, 2026
-          </a>
-        </ListItem>
+
         {/* <ListItem time={``}>
           <a href='https://www.seattleartbookfair.org/'>
             Seattle Art Book Fair
